@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.heading{
+    text-align: center;
+    /* margin-right: 900px; */
+    /* text-decoration: line-through; */
+    font-size: 2rem;
+    color: rgb(100, 52, 22);
+    padding: 1rem;
+    /* margin: 2rem; */
+    /* background-color: rgb(244, 235, 228); */
+}
+h1 span{
+    color: rgb(214, 150, 76);
+}
+.row{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+.vid-cont{
+    flex: 1 1 40rem;
+    position: relative;
+
+}
+.vid-cont video{
+    width: 600px; height: 400px;
+    margin-left: 50px;
+    object-fit: cover;
+    /* border: .6rem solid rgb(232, 223, 211); */
+    border-radius: .5rem;
+    /* box-shadow: .5rem .5rem rgb(232, 230, 227); */
+}
+.vid-cont h3{
+    position: absolute; top: 50%;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    background-color: rgb(236, 206, 181);
+    letter-spacing: 1rem;
+    width: 600px;
+    margin-left: 50px;
+    padding: 1rem 2rem;
+    text-align: center;
+    mix-blend-mode: screen;
+}
+.content{
+    flex: 1 1 40rem;
+}
+.content .choose{
+    text-align: center;
+    background-color: rgb(207, 126, 85);
+    width: 340px;
+    font-size: 2rem;
+    color: rgb(245, 245, 245);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.content p{
+    margin-right: 2rem;
+    font-size: 1.2rem;
+    color: rgb(61, 22, 4);
+    padding: .5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+}
+.conte1{
+    width: 800%;
+    align-items: center;
+    /* margin-left: 300px; */
+    padding: 10px;
+}
+.our{
+    color: rgb(108, 36, 5);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(240, 195, 173); 
+    text-align: center;
+    letter-spacing: 2px;
+    padding: 10px;
+    font-size: 25px;
+}
+.conte1 p{
+    padding: 20px;
+    text-align: center;
+    display: grid;
+    color: brown;
+
+}
+.our-l{
+    text-align: center;
+    line-height: 2rem;
+    color: brown;
+    font-size: large;
+    padding: 20px;
+}
