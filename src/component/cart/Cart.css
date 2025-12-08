@@ -82,3 +82,26 @@
   }
 }
 
+@media (max-width: 768px) {
+  .cart-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  .cart-item img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-container {
+    padding: 1rem;
+  }
+  .cart-container h1 {
+    font-size: 1.5rem;
+  }
+  .cart-total {
+    font-size: 1.2rem;
+  }
+}
+

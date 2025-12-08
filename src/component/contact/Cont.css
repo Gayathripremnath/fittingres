@@ -77,3 +77,22 @@ button{
    button:hover{
         color: white;
 }
+
+@media (max-width: 768px) {
+    .contact-form {
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-page h2 {
+        font-size: 20px;
+    }
+    .contact-form {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

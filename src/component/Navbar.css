@@ -32,3 +32,28 @@ body{
 .imag1{
     padding: 10px;
 }
+
+@media (max-width: 768px) {
+    .navb {
+        flex-direction: column;
+        padding: 10px;
+    }
+    .linkk {
+        padding: 10px;
+        font-size: 14px;
+    }
+    .logo {
+        height: 30px;
+        width: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navb h1 {
+        font-size: 20px;
+    }
+    .linkk {
+        padding: 5px;
+        font-size: 12px;
+    }
+}

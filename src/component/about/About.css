@@ -98,3 +98,39 @@ h1 span{
     font-size: large;
     padding: 20px;
 }
+
+@media (max-width: 768px) {
+    .heading {
+        font-size: 1.5rem;
+    }
+    .row {
+        flex-direction: column;
+    }
+    .vid-cont video, .vid-cont h3 {
+        width: 100%;
+        margin-left: 0;
+    }
+    .content .choose {
+        width: 100%;
+        font-size: 1.5rem;
+    }
+    .content p {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .heading {
+        font-size: 1.2rem;
+    }
+    .vid-cont video {
+        height: 250px;
+    }
+    .vid-cont h3 {
+        font-size: 2rem;
+        letter-spacing: 0.5rem;
+    }
+    .our {
+        font-size: 18px;
+    }
+}

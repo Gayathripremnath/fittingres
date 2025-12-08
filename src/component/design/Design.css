@@ -102,3 +102,32 @@ body{
 .cart-dropdown{
     color: white;
 }
+
+@media (max-width: 768px) {
+    .box-area {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-gap: 20px;
+    }
+    .dress-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .dress-card img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .box-area {
+        grid-template-columns: 1fr;
+    }
+    .box img {
+        height: 350px;
+    }
+    .overlay h3 {
+        font-size: 20px;
+    }
+    .dress-card img {
+        height: 200px;
+    }
+}

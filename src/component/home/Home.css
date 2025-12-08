@@ -216,4 +216,79 @@
     border-radius: 2rem;
 }
 
+@media (max-width: 1024px) {
+    .text {
+        font-size: 50px;
+        letter-spacing: 20px;
+    }
+    .find {
+        font-size: 30px;
+        letter-spacing: 1rem;
+    }
+    .boddy, .trad {
+        flex-direction: column;
+        align-items: center;
+    }
+    .container, .container-tra {
+        width: 300px;
+    }
+    .card, .card-tra {
+        width: 300px;
+    }
+    .home3 {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .back {
+        height: 60vh;
+    }
+    .text {
+        font-size: 35px;
+        letter-spacing: 10px;
+        padding-top: 100px;
+    }
+    .find {
+        font-size: 25px;
+        letter-spacing: 0.5rem;
+    }
+    .container, .container-tra {
+        width: 250px;
+    }
+    .card, .card-tra, .front, .front-one, .front-two, .front-tra, .front-tra-one, .front-tra-two, .back-side, .back-side-tra {
+        width: 250px;
+        height: 400px;
+    }
+    .home3 img {
+        width: 250px;
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .text {
+        font-size: 25px;
+        letter-spacing: 5px;
+    }
+    .find {
+        font-size: 20px;
+        letter-spacing: 0.3rem;
+    }
+    .container, .container-tra {
+        width: 200px;
+    }
+    .card, .card-tra, .front, .front-one, .front-two, .front-tra, .front-tra-one, .front-tra-two, .back-side, .back-side-tra {
+        width: 200px;
+        height: 350px;
+    }
+    .home3 img {
+        width: 200px;
+        height: 250px;
+        padding: 10px;
+    }
+}
+
 
