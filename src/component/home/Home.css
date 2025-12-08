@@ -230,10 +230,12 @@
     .find {
         font-size: 30px;
         letter-spacing: 1rem;
+        margin-top: 100px;
     }
     .boddy, .trad {
         flex-direction: column;
         align-items: center;
+        margin-top: 50px;
     }
     .container, .container-tra {
         width: 300px;
@@ -260,6 +262,10 @@
     .find {
         font-size: 25px;
         letter-spacing: 0.5rem;
+        margin-top: 150px;
+    }
+    .boddy, .trad {
+        margin-top: 80px;
     }
     .container, .container-tra {
         width: 250px;
@@ -282,6 +288,10 @@
     .find {
         font-size: 20px;
         letter-spacing: 0.3rem;
+        margin-top: 200px;
+    }
+    .boddy, .trad {
+        margin-top: 100px;
     }
     .container, .container-tra {
         width: 200px;
